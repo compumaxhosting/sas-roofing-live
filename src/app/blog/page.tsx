@@ -10,6 +10,16 @@ import React from "react";
 
 const slides = [
   {
+    title: "How to Choose the Best Roofing Company in New York City: 10 Things to Check",
+    shortTitle: "Roofing Companies Near NYC",
+    description:
+      "Compare licensing, insurance, estimates, materials, warranties, and experience before hiring one of the roofing companies near New York, NY.",
+    date: "10 Dec 2026",
+    image: "/blog/roofing-companies-new-york-ny.jpg",
+    link: "roofing-companies-near-new-york-ny",
+    initialLikes: 0,
+  },
+  {
     title: "How to Choose the Best Waterproofing Company in New York City",
     shortTitle: "Best Waterproofing Company in NYC",
     description:

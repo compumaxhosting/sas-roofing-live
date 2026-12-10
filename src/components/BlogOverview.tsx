@@ -13,6 +13,10 @@ export function BlogsOverview() {
 
   const plans = [
     {
+      name: "How to Choose the Best Roofing Company in New York City",
+      path: "/blog/roofing-companies-near-new-york-ny",
+    },
+    {
       name: "How to Choose the Best Waterproofing Company in New York City",
       path: "/blog/how-to-choose-best-waterproofing-company-new-york-city",
     },
